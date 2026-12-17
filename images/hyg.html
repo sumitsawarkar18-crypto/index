@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body onload="welcome()">
+    <h1 id="heading">Sumit</h1>
+    <button onclick="chanXyz()">Click</button>
+    <h2   onmouseover="hello(this)">welcome to my webpage</h2>
+    <button onclick="changebgColor()"> To Change BG</button>
+    <ul type="">
+        <li>sumit</li>
+        <li>swaraj</li>
+        <li>subhan</li>
+
+    </ul>
+    <script> 
+        function chanXyz()
+       {
+         document.getElementById("heading").textContent="HEY";
+        }
+        function welcome()
+        {
+            alert("Loaded successfully");
+        }
+        function hello(element)
+        {
+           element.textContent="hey";
+        }
+        function changebgColor()
+        {
+            document.body.style.backgroundColor="red";
+        }
+
+    </script>
+</body>
+</html>
